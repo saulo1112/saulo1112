@@ -67,11 +67,12 @@ Eager to contribute to society through data, technology and software, mixing mac
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saulo1112&layout=compact&hide_border=true&langs_count=6&hide=html,css,jupyter%20notebook,powershell&bg_color=0B3B30&title_color=FFEBB0&text_color=FFFFFF&border_radius=16" alt="Top languages, excluding HTML, CSS, notebooks and PowerShell" />
+<img src="./goose.svg" width="300" align="top" alt="A pixel art goose walking on top of the languages card" /><br />
+<img width="300" align="top" src="https://github-stats-extended.vercel.app/api/top-langs/?username=saulo1112&layout=compact&hide_border=true&langs_count=6&hide=html,css,jupyter%20notebook,powershell&bg_color=0B3B30&title_color=FFEBB0&text_color=FFFFFF&border_radius=16" alt="Top languages, excluding HTML, CSS, notebooks and PowerShell" />
 
 </div>
 
-<div align="center"><img src="./footprints.svg" width="100%" alt="" /></div>
+---
 
 ### Let's connect
 
