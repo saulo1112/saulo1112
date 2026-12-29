@@ -31,7 +31,7 @@ Seven competitions, with six finishes in the top 13%.
 | Competition | Rank | Top |
 |---|---|---|
 | 🥈 [Gemma 4 Developer Agent Competition (Google)](https://github.com/saulo1112/gemma4-developer-agent-silver) | 201 of 7,139 | 3% |
-| IEEE BigData Cup 2026, AI Emulation Challenge | 5 of 287 | 2% |
+| [IEEE BigData Cup 2026, AI Emulation Challenge](https://github.com/saulo1112/CarbonGlobe-ai-emulation) | 5 of 287 | 2% |
 | Kaggriculture | 1,148 of 10,148 | 12% |
 | RSNA Knee Abnormality Detection | 703 of 6,299 | 12% |
 | IEEE Big Data 2026, Traffic Flow Bench | 97 of 801 | 13% |
